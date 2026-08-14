@@ -1,0 +1,32 @@
+{
+  "/UserApp": {
+    "target": "https://api.freeprojectapi.com/api",
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/UserApp": "/UserApp"
+    }
+  },
+  "/products": {
+    "target": "https://dummyjson.com",
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/products": "/products"
+    }
+  },
+  "/carts": {
+    "target": "https://dummyjson.com",
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/carts": "/carts"
+    }
+  },
+
+  "/api": {
+    "target": "http://localhost:4242",
+    "secure": true,
+    "changeOrigin": true
+  }
+}

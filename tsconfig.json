@@ -1,0 +1,50 @@
+/* To learn more about this file see: https://angular.io/config/tsconfig */
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "outDir": "./dist/out-tsc",
+    "strict": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "sourceMap": true,
+    "declaration": false,
+    "experimentalDecorators": true,
+    "moduleResolution": "bundler",
+    "importHelpers": true,
+    "target": "ES2022",
+    "module": "ES2022",
+    "useDefineForClassFields": false,
+    "baseUrl": "src",
+    "paths": {
+      "@api": ["app/api/index.ts"],
+      "@components/*": ["app/components/*"],
+      "@core/*": ["app/core/*"],
+      "@features/*": ["app/features/*"],
+      "@app-types/*": ["app/types/*"],
+      "@pages/*": ["app/pages/*"],
+      "@utils/*": ["app/utils/*"],
+      "@test-utils": ["app/test-utils/index.ts"],
+      "@test-utils/*": ["app/test-utils/*"],
+      "@custom-form/*": ["app/features/custom-form/*"],
+      "@custom-form-validators/*": ["app/features/custom-form-validators/*"],
+      "@auth-module/*": ["app/modules/auth-module/*"],
+      "@env": ["environment/environment"],
+      "@user-module/*": ["app/modules/user-module/*"],
+      "@product-module/*": ["app/modules/product-module/*"],
+      "@cart-module/*": ["app/modules/cart-module/*"],
+      "@checkout-module/*": ["app/modules/checkout-module/*"]
+    }
+  },
+  "angularCompilerOptions": {
+    "enableI18nLegacyMessageIdFormat": false,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true,
+    "strictTemplates": true
+  },
+  "include": ["src/**/*.ts", "jest-globals.d.ts"],
+  "exclude": ["**/*.spec.ts.snap"]
+}
