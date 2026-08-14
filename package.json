@@ -67,7 +67,7 @@
     "@playwright/test": "^1.49.0",
     "jest-preset-angular": "^16.1.1",
     "jsdom": "^28.1.0",
-    "postcss": "^8.5.3",
+    "postcss": "^8.5.26",
     "source-map-explorer": "^2.5.3",
     "tailwindcss": "^4.1.16",
     "typescript": "~5.9.2",
